@@ -4,7 +4,7 @@
 <a href="https://github.com/twelive/JUNGLE/wiki">🐲 멋쟁이사자처럼 FESP 1기 | 12조 🐲</a>
 
 
-<h2><summary>🧩Convention</summary></h2>
+<h2><summary>🧩Rule</summary></h2>
 <ul>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9Commit-Convention">🧩Commit Convention</a></li>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9Coding-Convention">🧩Coding Convention</a></li>
