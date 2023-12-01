@@ -1,15 +1,15 @@
 <h1>Twellve</h1>
 
-<h1>🦁 프로젝트 소개 🦁</h1>
-<a href="https://github.com/twelive/JUNGLE/wiki">🦁 멋쟁이사자처럼 FESP 1기 | 12조 🦁</a>
+<h1>🐲 프로젝트 소개 🐲</h1>
+<a href="https://github.com/twelive/JUNGLE/wiki">🐲 멋쟁이사자처럼 FESP 1기 | 12조 🐲</a>
 
 
-<h2><summary>🙏🏻Convention</summary></h2>
+<h2><summary>🧩Convention</summary></h2>
 <ul>
-<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%99%8F%F0%9F%8F%BBCommit-Convention">🙏🏻Commit Convention</a></li>
-<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%99%8F%F0%9F%8F%BBCoding-Convention">🙏🏻Coding Convention</a></li>
-<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%99%8F%F0%9F%8F%BB%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">🙏🏻기술 스택</a></li>
-<Li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%99%8F%F0%9F%8F%BB%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0">🙏🏻폴더 구조</a></li>
+<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%99%8F%F0%9F%8F%BBCommit-Convention">🧩Commit Convention</a></li>
+<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%99%8F%F0%9F%8F%BBCoding-Convention">🧩Coding Convention</a></li>
+<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%99%8F%F0%9F%8F%BB%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">🧩기술 스택</a></li>
+<Li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%99%8F%F0%9F%8F%BB%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0">🧩폴더 구조</a></li>
 </ul>
 
 
