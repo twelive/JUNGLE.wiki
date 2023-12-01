@@ -1,5 +1,7 @@
 # 🦁 멋쟁이사자처럼 FESP 1기 | 12조 🦁
-<img width="951" alt="image" src="https://github.com/twelive/final-project/assets/125878245/9722f4a2-4448-473f-b373-c3d8b78e36e5">
+
+![image 22](https://github.com/twelive/JUNGLE/assets/125878245/d275c8d3-599d-4f82-9744-df43407a6031)
+
 
 
 ## Twellve 프로젝트 🍇🍇
