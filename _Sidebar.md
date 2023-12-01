@@ -6,10 +6,12 @@
 
 <h2><summary>🧩Convention</summary></h2>
 <ul>
-<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%99%8F%F0%9F%8F%BBCommit-Convention">🧩Commit Convention</a></li>
-<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%99%8F%F0%9F%8F%BBCoding-Convention">🧩Coding Convention</a></li>
-<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%99%8F%F0%9F%8F%BB%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">🧩기술 스택</a></li>
-<Li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%99%8F%F0%9F%8F%BB%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0">🧩폴더 구조</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9Commit-Convention">🧩Commit Convention</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9Coding-Convention">🧩Coding Convention</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">🧩기술 스택</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0">🧩폴더 구조</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9Type-Convention">🧩Type Convention</a></li>
+
 </ul>
 
 
