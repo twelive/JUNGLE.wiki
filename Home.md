@@ -3,9 +3,7 @@
 
 
 ## Twellve 프로젝트 🍇🍇
-|Desktop|Mobile|
-|:------:|:-----:|
-|||
+
 
 ## 👩‍👩‍👧‍👧팀원 소개
 | [신명화](https://github.com/MyoungHwaShin)   | [서진만](https://github.com/seojinman)   | [정소이](https://github.com/uniS2)   | [전선용](https://github.com/sy0725)   |   
