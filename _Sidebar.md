@@ -18,8 +18,8 @@
 <h2><summary>1주차 회고</summary></h2>
 <ul>
 <li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-20%EC%9D%BC(%EC%9B%94)-%E2%80%90-01%EC%9D%BC%EC%B0%A8">🍏2023년 12월 05일(화) ‐ 01일차</a></li>
-<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-21%EC%9D%BC(%ED%99%94)-%E2%80%90-02%EC%9D%BC%EC%B0%A8">🍏2023년 12월 06일(수) ‐ 02일차</a></li>
-<li><a href ="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-22%EC%9D%BC(%EC%88%98)-%E2%80%90-03%EC%9D%BC%EC%B0%A8">🍏2023년 12월 07일(목) ‐ 03일차</a></li>
+<li>🍏2023년 12월 06일(수) ‐ 02일차</li>
+<li>🍏2023년 12월 07일(목) ‐ 03일차</li>
 <li>🍏2023년 12월 08일(금) ‐ 04일차</li>
 <li>🍏2023년 12월 09일(토) ‐ 05일차</li>
 <li>🍏2023년 12월 10일(일) ‐ 06일차</li>
