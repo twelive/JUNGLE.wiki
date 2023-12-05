@@ -2,7 +2,7 @@
 
 <h1><a href="https://github.com/twelive/JUNGLE/wiki">🐲 프로젝트 소개 🐲</a></h1>
 <ul>
-<li><a>🌿일정 계획</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8C%BF%EC%9D%BC%EC%A0%95-%EA%B3%84%ED%9A%8D">🌿일정 계획</a></li>
 </ul>
 
 <h2>🧩Rule</h2>
