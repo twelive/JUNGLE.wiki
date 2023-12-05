@@ -1,27 +1,26 @@
 <h1>Twellve</h1>
 
-<h1>🐲 프로젝트 소개 🐲</h1>
-<a href="https://github.com/twelive/JUNGLE/wiki">🐲 멋쟁이사자처럼 FESP 1기 | 12조 🐲</a>
+<h1><a href="https://github.com/twelive/JUNGLE/wiki">🐲 프로젝트 소개 🐲</a></h1>
 
 <h2>🧩Rule</h2>
 <ul>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9Commit-Convention">🧩Commit Convention</a></li>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9Coding-Convention">🧩Coding Convention</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9Type-Convention">🧩Type Convention</a></li>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">🧩기술 스택</a></li>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0">🧩폴더 구조</a></li>
-<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9Type-Convention">🧩Type Convention</a></li>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9Type-Convention">🧩User Flow</a></li>
 </ul>
 
 <h2>🍏주간 스프린트</h2>
-<h3>스프린트 목표</h3>
-<ul>
-<li><a href="">1주차</a></li>
-<li><a href="">2주차</a></li>
-<li><a href="">3주차</a></li>
-</ul>
+
+<h3>1주차 스프린트</h3>
+<ol>
+<li><a href="">목표</a></li>
+<li><a href="">회고</a></li>
+</ol>
 <details>
-<summary><h3>1주차 스프린트 데일리 스크럼</h3></summary>
+<summary>데일리 스크럼</summary>
 <ul>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-05%EC%9D%BC(%ED%99%94)-%E2%80%90-01%EC%9D%BC%EC%B0%A8">🍏2023년 12월 05일(화) ‐ 01일차</a></li>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-06%EC%9D%BC(%EC%88%98)-%E2%80%90-02%EC%9D%BC%EC%B0%A8">🍏2023년 12월 06일(수) ‐ 02일차</a></li>
@@ -32,8 +31,13 @@
 </ul>
 </details>
 
+<h3>2주차 스프린트</h3>
+<ol>
+<li><a href="">목표</a></li>
+<li><a href="">회고</a></li>
+</ol>
 <details>
-<summary><h3>2주차 스프린트 데일리 스크럼</h3></summary>
+<summary>데일리 스크럼</summary>
 <ul>
 <li>🍏2023년 12월 11일(월) ‐ 07일차</li>
 <li>🍏2023년 12월 12일(화) ‐ 08일차</li>
@@ -45,8 +49,13 @@
 </ul>
 </details>
 
+<h3>3주차 스프린트</h3>
+<ol>
+<li><a href="">목표</a></li>
+<li><a href="">회고</a></li>
+</ol>
 <details>
-<summary><h3>3주차 스프린트 데일리 스크럼</h3></summary>
+<summary>데일리 스크럼</summary>
 <ul>
 <li>🍏2023년 12월 18일(월) ‐ 14일차</li>
 <li>🍏2023년 12월 19일(화) ‐ 15일차</li>
