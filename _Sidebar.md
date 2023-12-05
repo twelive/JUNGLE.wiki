@@ -16,8 +16,8 @@
 
 <h3>🍏1주차 스프린트</h3>
 <ol>
-<li><a href="">목표</a></li>
-<li><a href="">회고</a></li>
+<li><a href="">WEEK 1 목표</a></li>
+<li><a href="">WEEK 1 회고</a></li>
 </ol>
 <details>
 <summary>데일리 스크럼</summary>
@@ -33,8 +33,8 @@
 
 <h3>🍏2주차 스프린트</h3>
 <ol>
-<li><a href="">목표</a></li>
-<li><a href="">회고</a></li>
+<li><a href="">WEEK 2 목표</a></li>
+<li><a href="">WEEK 2 회고</a></li>
 </ol>
 <details>
 <summary>데일리 스크럼</summary>
@@ -51,8 +51,8 @@
 
 <h3>🍏3주차 스프린트</h3>
 <ol>
-<li><a href="">목표</a></li>
-<li><a href="">회고</a></li>
+<li><a href="">WEEK 3 목표</a></li>
+<li><a href="">WEEK 3 회고</a></li>
 </ol>
 <details>
 <summary>데일리 스크럼</summary>
