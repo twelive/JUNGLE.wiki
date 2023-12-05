@@ -17,7 +17,7 @@
 
 <h2><summary>1주차 회고</summary></h2>
 <ul>
-<li><a href="https://github.com/twelive/final-project/wiki/%F0%9F%94%B72023%EB%85%84-11%EC%9B%94-20%EC%9D%BC(%EC%9B%94)-%E2%80%90-01%EC%9D%BC%EC%B0%A8">🍏2023년 12월 05일(화) ‐ 01일차</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-05%EC%9D%BC(%ED%99%94)-%E2%80%90-01%EC%9D%BC%EC%B0%A8">🍏2023년 12월 05일(화) ‐ 01일차</a></li>
 <li>🍏2023년 12월 06일(수) ‐ 02일차</li>
 <li>🍏2023년 12월 07일(목) ‐ 03일차</li>
 <li>🍏2023년 12월 08일(금) ‐ 04일차</li>
