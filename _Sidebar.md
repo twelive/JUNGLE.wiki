@@ -18,7 +18,7 @@
 
 <h2>🍏주간 스프린트</h2>
 
-<h3>🍏1주차 스프린트</h3>
+<h3>1주차 스프린트</h3>
 <ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%AA%A9%ED%91%9C">WEEEK 1 목표</a></li></ul>
 
 <details>
@@ -34,7 +34,7 @@
 </details>
 
 
-<h3>🍏2주차 스프린트</h3>
+<h3>2주차 스프린트</h3>
 <ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%AA%A9%ED%91%9C">WEEK 2 목표</a></li></ul>
 
 <details>
@@ -51,7 +51,7 @@
 </details>
 
 
-<h3>🍏3주차 스프린트</h3>
+<h3>3주차 스프린트</h3>
 <ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%AA%A9%ED%91%9C">WEEK 3 목표</a></li></ul>
 
 <details>
