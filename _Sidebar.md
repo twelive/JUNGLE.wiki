@@ -1,8 +1,9 @@
 <h1>Twellve</h1>
 
 <h1><a href="https://github.com/twelive/JUNGLE/wiki">🐲 프로젝트 소개 🐲</a></h1>
-
-
+<ul>
+<li><a>🌿일정 계획</a></li>
+</ul>
 
 <h2>🧩Rule</h2>
 <ul>
