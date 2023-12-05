@@ -2,6 +2,8 @@
 
 <h1><a href="https://github.com/twelive/JUNGLE/wiki">🐲 프로젝트 소개 🐲</a></h1>
 
+
+
 <h2>🧩Rule</h2>
 <ul>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9Commit-Convention">🧩Commit Convention</a></li>
@@ -12,13 +14,13 @@
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%A9Type-Convention">🧩User Flow</a></li>
 </ul>
 
+
+
 <h2>🍏주간 스프린트</h2>
 
 <h3>🍏1주차 스프린트</h3>
-<ol>
-<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%AA%A9%ED%91%9C">WEEK 1 목표</a></li>
-<li><a href="">WEEK 1 회고</a></li>
-</ol>
+<ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%AA%A9%ED%91%9C">WEEEK 1 목표</a></li></ul>
+
 <details>
 <summary>데일리 스크럼</summary>
 <ul>
@@ -31,11 +33,10 @@
 </ul>
 </details>
 
+
 <h3>🍏2주차 스프린트</h3>
-<ol>
-<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%AA%A9%ED%91%9C">WEEK 2 목표</a></li>
-<li><a href="">WEEK 2 회고</a></li>
-</ol>
+<ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%AA%A9%ED%91%9C">WEEK 2 목표</a></li></ul>
+
 <details>
 <summary>데일리 스크럼</summary>
 <ul>
@@ -49,11 +50,10 @@
 </ul>
 </details>
 
+
 <h3>🍏3주차 스프린트</h3>
-<ol>
-<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%AA%A9%ED%91%9C">WEEK 3 목표</a></li>
-<li><a href="">WEEK 3 회고</a></li>
-</ol>
+<ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%AA%A9%ED%91%9C">WEEK 3 목표</a></li></ul>
+
 <details>
 <summary>데일리 스크럼</summary>
 <ul>
@@ -67,3 +67,10 @@
 </ul>
 </details>
 
+
+<h2>🌳주간 회고</h2>
+<ul>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8C%B31%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">🌳1주차 주간 회고</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8C%B32%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">🌳2주차 주간 회고</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8C%B33%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">🌳3주차 주간 회고</a></li>
+</ul>
