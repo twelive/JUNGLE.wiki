@@ -20,7 +20,7 @@
 <li> Docs : 문서 수정 (문서 추가, 수정, 삭제, README)  </li>
 <li> Init : 초기 생성, 라이브러리, 프레임워크 등 설치 </li>
 <li> Rename : 파일 혹은 폴더명을 수정하거나 옮기는 작업만 한 경우  </li>
-<li> Remove : 파일을 삭제하는 작업만 수행한 경우/li>
+<li> Remove : 파일을 삭제하는 작업만 수행한 경우</li>
 <li> Sync : 팀원들과 동기화 </li>
 <li> Deploy : 배포</li>
 <li> Bug : 버그 발생시 </li>
