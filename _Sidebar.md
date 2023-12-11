@@ -41,13 +41,13 @@
 <details>
 <summary>데일리 스크럼</summary>
 <ul>
-<li>🍏2023년 12월 11일(월) ‐ 07일차</li>
-<li>🍏2023년 12월 12일(화) ‐ 08일차</li>
-<li>🍏2023년 12월 13일(수) ‐ 09일차</li>
-<li>🍏2023년 12월 14일(목) ‐ 10일차</li>
-<li>🍏2023년 12월 15일(금) ‐ 11일차</li>
-<li>🍏2023년 12월 16일(토) ‐ 12일차</li>
-<li>🍏2023년 12월 17일(일) ‐ 13일차</li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-11%EC%9D%BC(%EC%9B%94)-%E2%80%90-07%EC%9D%BC%EC%B0%A8">🍏2023년 12월 11일(월) ‐ 07일차</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-12%EC%9D%BC(%ED%99%94)-%E2%80%90-08%EC%9D%BC%EC%B0%A8">🍏2023년 12월 12일(화) ‐ 08일차</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-13%EC%9D%BC(%EC%88%98)-%E2%80%90-09%EC%9D%BC%EC%B0%A8">🍏2023년 12월 13일(수) ‐ 09일차</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-14%EC%9D%BC(%EB%AA%A9)-%E2%80%90-10%EC%9D%BC%EC%B0%A8">🍏2023년 12월 14일(목) ‐ 10일차</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-15%EC%9D%BC(%EA%B8%88)-%E2%80%90-11%EC%9D%BC%EC%B0%A8">🍏2023년 12월 15일(금) ‐ 11일차</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-16%EC%9D%BC(%ED%86%A0)-%E2%80%90-12%EC%9D%BC%EC%B0%A8">🍏2023년 12월 16일(토) ‐ 12일차</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-17%EC%9D%BC(%EC%9D%BC)-%E2%80%90-13%EC%9D%BC%EC%B0%A8">🍏2023년 12월 17일(일) ‐ 13일차</a></li>
 </ul>
 </details>
 
