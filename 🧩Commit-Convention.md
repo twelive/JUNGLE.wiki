@@ -13,6 +13,7 @@
 <ul>
 <li> Feat: 새로운 기능 추가  </li>
 <li> Fix : 버그 수정 </li>
+<li> Bug : 버그 발생시 </li>
 <li> Refactor : 코드 리팩토링  </li>
 <li> MarkUp : 마크업 (HTML) 변경</li>
 <li> Style : 코드 형식, 세미콜론 추가 등 스타일 변경</li>
@@ -23,7 +24,7 @@
 <li> Remove : 파일을 삭제하는 작업만 수행한 경우</li>
 <li> Sync : 팀원들과 동기화 </li>
 <li> Deploy : 배포</li>
-<li> Bug : 버그 발생시 </li>
+<li> Assets : 사진 파일 추가 한 경우</li>
 </ul>
 
 <h3>🟢 필수가 아닌 Optional 🟢</h3>
