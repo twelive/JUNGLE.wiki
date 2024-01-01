@@ -72,10 +72,10 @@
 
 <h4>개인 스크럼</h4>
 <ul>
-<li><a href="#">🍏신명화</a></li>
-<li><a href="#">🍏서진만</a></li>
-<li><a href="#">🍏정소이</a></li>
-<li><a href="#">🍏전선용</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F%EC%8B%A0%EB%AA%85%ED%99%94">🍏신명화</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F%EC%84%9C%EC%A7%84%EB%A7%8C">🍏서진만</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F%EC%A0%95%EC%86%8C%EC%9D%B4">🍏정소이</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F%EC%A0%84%EC%84%A0%EC%9A%A9">🍏전선용</a></li>
 </ul>
 
 
