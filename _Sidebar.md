@@ -63,8 +63,7 @@
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-20%EC%9D%BC(%EC%88%98)-%E2%80%90-16%EC%9D%BC%EC%B0%A8">🍏2023년 12월 20일(수) ‐ 16일차</a></li>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-21%EC%9D%BC(%EB%AA%A9)-%E2%80%90-17%EC%9D%BC%EC%B0%A8">🍏2023년 12월 21일(목) ‐ 17일차</a></li>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-22%EC%9D%BC(%EA%B8%88)-%E2%80%90-18%EC%9D%BC%EC%B0%A8">🍏2023년 12월 22일(금) ‐ 18일차</a></li>
-<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-23%EC%9D%BC(%ED%86%A0)-%E2%80%90-19%EC%9D%BC%EC%B0%A8">🍏2023년 12월 23일(토) ‐ 19일차</a></li>
-<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-24%EC%9D%BC(%EC%9D%BC)-%E2%80%90-20%EC%9D%BC%EC%B0%A8">🍏2023년 12월 24일(일) ‐ 20일차</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F2023%EB%85%84-12%EC%9B%94-23-%E2%80%90-25%EC%9D%BC">🍏2023년 12월 23 - 25일</a></li>
 </ul>
 </details>
 
