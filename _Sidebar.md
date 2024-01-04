@@ -68,7 +68,9 @@
 </details>
 
 <h2>🧰리팩토링</h2>
-<ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%B0%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EB%AA%A9%ED%91%9C">리팩토링 목표</a></li></ul>
+<ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%B0%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EB%AA%A9%ED%91%9C">리팩토링 목표</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%B0%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">리팩토링 주간 회고</a></li>
+</ul>
 
 <h3>개인 스크럼</h3>
 <ul>
@@ -94,5 +96,4 @@
 <ul>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8C%B31%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">🌳1주차 주간 회고</a></li>
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8C%B32%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">🌳2주차 주간 회고</a></li>
-<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8C%B33%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">🌳3주차 주간 회고</a></li>
 </ul>
