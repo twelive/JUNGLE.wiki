@@ -78,6 +78,17 @@
 <li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%B0%EC%A0%84%EC%84%A0%EC%9A%A9">🧰전선용</a></li>
 </ul>
 
+<h3>🍏추가 기능구현</h3>
+<ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5%EA%B5%AC%ED%98%84">기능구현 목표</a></li></ul>
+
+<h4>개인 스크럼</h4>
+<ul>
+<li><a href="#">🍏신명화</a></li>
+<li><a href="#">🍏서진만</a></li>
+<li><a href="#">🍏정소이</a></li>
+<li><a href="#">🍏전선용</a></li>
+</ul>
+
 
 <h2>🌳주간 회고</h2>
 <ul>
