@@ -67,8 +67,8 @@
 </ul>
 </details>
 
-<h3>리팩토링</h3>
-<ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EB%AA%A9%ED%91%9C">리팩토링 목표</a></li></ul>
+<h3>🧰리팩토링</h3>
+<ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%A7%B0%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EB%AA%A9%ED%91%9C">리팩토링 목표</a></li></ul>
 
 <h4>개인 스크럼</h4>
 <ul>
