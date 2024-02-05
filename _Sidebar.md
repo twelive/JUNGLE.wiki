@@ -18,6 +18,11 @@
 
 
 <h2>🍏주간 스프린트</h2>
+<h3>주간 회고</h3>
+<ul>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8C%B31%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">🌳1주차 주간 회고</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8C%B32%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">🌳2주차 주간 회고</a></li>
+</ul>
 
 <h3>1주차 스프린트</h3>
 <ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%AA%A9%ED%91%9C">WEEEK 1 목표</a></li></ul>
@@ -81,7 +86,11 @@
 </ul>
 
 <h2>🍏추가 기능구현</h2>
-<ul><li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5%EA%B5%AC%ED%98%84">기능구현 목표</a></li></ul>
+<ul>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8D%8F%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5%EA%B5%AC%ED%98%84">1월 기능구현 목표</a></li>
+<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8C%9F-2%EC%9B%94-%EA%B8%B0%EB%8A%A5%EA%B5%AC%ED%98%84-%EB%AA%A9%ED%91%9C">2월 기능구현 목표</a></li>
+</ul>
+
 
 <h3>개인 스크럼</h3>
 <ul>
@@ -89,11 +98,4 @@
 <li><a href="#">🍏서진만</a></li>
 <li><a href="#">🍏정소이</a></li>
 <li><a href="#">🍏전선용</a></li>
-</ul>
-
-
-<h2>🌳주간 회고</h2>
-<ul>
-<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8C%B31%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">🌳1주차 주간 회고</a></li>
-<li><a href="https://github.com/twelive/JUNGLE/wiki/%F0%9F%8C%B32%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">🌳2주차 주간 회고</a></li>
 </ul>
